@@ -6,15 +6,18 @@
 /* Шрифт */
 body {
     font-family: 'Montserrat', sans-serif;
+    background-color: #696969;
 }
-
+.apa{
+    background-color: #727272 !important;
+}
 .navbar-brand img {
     transition: transform 0.25s ease, filter 0.25s ease;
 }
 
 .navbar-brand:hover img {
     transform: scale(1.04);
-    filter: drop-shadow(0 4px 10px rgba(255, 193, 7, 0.35));
+    filter: drop-shadow(0 4px 10px rgba(255, 255, 255, 0.35));
 }
 
 /* Hero-секція */
@@ -25,6 +28,16 @@ body {
     overflow: hidden;
 }
 
+.appa{
+    background-color: rgb(63, 63, 63) !important;
+    border-color: #212529;
+}
+.money{
+    color:black;
+}
+.appa:hover{
+    border: 2px solid black !important;
+}
 #productsGrid .card {
     transition: all 0.3s ease;
 }

@@ -157,12 +157,12 @@ function displayProducts(products) {
 
 // ========== Створення картки товару ==========
 function createProductCard(product) {
-    return `<div class="card" style="width: 18rem;">
+    return `<div class="card apa" style="width: 18rem;">
         <img src="img/${product.image}" class="card-img-top" alt="${product.title}">
-        <div class="card-body">
+        <div class="card-body ">
             <h5 class="card-title">${product.title}</h5>
-            <p class="card-text text-primary fw-bold">${product.price} грн </p>
-            <button onclick="addToCart(${product.id})"  class="btn btn-warning add-to-cart-btn"> <i class="bi bi-cart-plus"></i> В кошик</button>
+            <p class="card-text  fw-bold">${product.price} грн </p>
+            <button onclick="addToCart(${product.id})"  class="btn btn-warning appa add-to-cart-btn"> <i class="bi bi-cart-plus"></i> В кошик</button>
         </div>
     </div>`;
 }
@@ -214,7 +214,7 @@ function displayCart() {
           <div class="flex-grow-1">
               <h5 class="card-title mb-1">${product.title}</h5>
               <p class="card-text text-muted mb-1">Кількість: ${product.quantity}</p>
-              <p class="card-text text-primary fw-bold mb-0">Ціна: ${product.price} грн</p>
+              <p class="card-text  fw-bold mb-0">Ціна: ${product.price} грн</p>
           </div>
         </div>
       </div>
